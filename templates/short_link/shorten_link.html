@@ -1,0 +1,10 @@
+{% extends 'base.html' %} {% block content %}
+<h1>Shorten a Link</h1>
+<form method="POST">
+
+  {% csrf_token %}
+  <label for="long_link">Long Link:</label>
+  <input type="text" id="long_link" name="long_link" required /><br /><br />
+  <button type="submit">Shorten</button>
+</form>
+{% endblock %}

@@ -35,7 +35,12 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    # app that can shorten a url
+    'short_link',
+    
+    # app that can track a website visitor's location
     'location',
+    
 ]
 
 MIDDLEWARE = [
